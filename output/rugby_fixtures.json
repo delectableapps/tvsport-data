@@ -1,7 +1,7 @@
 {
   "sport": "rugby_union",
-  "generated_at": "2026-11-30T12:55:41Z",
-  "lastUpdated": "2026-11-30T12:55:41Z",
+  "generated_at": "2026-12-01T18:34:37Z",
+  "lastUpdated": "2026-12-01T18:34:37Z",
   "fixture_count": 84,
   "competitions": [
     {
@@ -668,8 +668,10 @@
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
+            "S4C Clic",
             "S4C Digital",
-            "S4C Sgorio Cymru"
+            "S4C Sgorio Cymru",
+            "YouTube: S4C Chwaraeon"
           ],
           "type": "free_tv",
           "coverage": "live",
@@ -1095,16 +1097,13 @@
           "region": "UK",
           "broadcaster": "Premier Sports",
           "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
+            "Premier Sports GB Player",
+            "Premier Sports Rugby UK"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "4 matches per round + finals — not every match is shown in the UK"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -5043,6 +5042,20 @@
           "source": "liveonsat"
         },
         {
+          "territory": "United Kingdom",
+          "region": "UK",
+          "broadcaster": "S4C",
+          "channels": [
+            "S4C Clic",
+            "S4C Digital",
+            "YouTube: S4C Chwaraeon"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Republic of Ireland",
           "region": "Europe",
           "broadcaster": "Premier Sports Ireland",
@@ -5227,7 +5240,7 @@
           "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 17,
+      "broadcaster_count": 18,
       "source": "liveonsat",
       "needs_review": true
     },
@@ -6220,6 +6233,18 @@
           "source": "rights"
         },
         {
+          "territory": "Portugal",
+          "region": "Europe",
+          "broadcaster": "Sport TV",
+          "channels": [
+            "Sport TV6 Portugal"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Romania",
           "region": "Europe",
           "broadcaster": "Canal+",
@@ -6571,7 +6596,7 @@
           "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 39,
+      "broadcaster_count": 40,
       "source": "liveonsat",
       "needs_review": true
     },
