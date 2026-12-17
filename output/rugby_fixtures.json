@@ -1,7 +1,7 @@
 {
   "sport": "rugby_union",
-  "generated_at": "2026-12-17T08:02:40Z",
-  "lastUpdated": "2026-12-17T08:02:40Z",
+  "generated_at": "2026-12-17T09:15:08Z",
+  "lastUpdated": "2026-12-17T09:15:08Z",
   "fixture_count": 89,
   "competitions": [
     {
@@ -18191,17 +18191,17 @@
       "needs_review": true
     },
     {
-      "id": "echc_DRA_BAY_2027-01-08",
+      "id": "ecc_GLA_LEI_2027-01-08",
       "sport": "rugby_union",
-      "competition": "EPCR Challenge Cup",
-      "comp_code": "ECHC",
-      "home_team": "Dragons",
-      "away_team": "Bayonne",
+      "competition": "Investec Champions Cup",
+      "comp_code": "ECC",
+      "home_team": "Glasgow Warriors",
+      "away_team": "Leicester Tigers",
       "kickoff": "2027-01-08T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "venue": "Rodney Parade",
+      "venue": "Scotstoun Stadium",
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": false,
