@@ -1,7 +1,7 @@
 {
   "sport": "rugby_union",
-  "generated_at": "2026-12-23T09:33:12Z",
-  "lastUpdated": "2026-12-23T09:33:12Z",
+  "generated_at": "2026-12-24T08:17:39Z",
+  "lastUpdated": "2026-12-24T08:17:39Z",
   "fixture_count": 132,
   "competitions": [
     {
@@ -4673,13 +4673,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Sky Sport NZ",
           "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
+            "Sky Sport 1 NZ"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Pacific Islands",
@@ -4901,7 +4900,8 @@
           "region": "Europe",
           "broadcaster": "Canal+",
           "channels": [
-            "Canal+ Sport France"
+            "Canal+ France",
+            "Canal+ Live 2 France"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -5023,13 +5023,12 @@
           "region": "Europe",
           "broadcaster": "Movistar",
           "channels": [
-            "Movistar Plus+",
             "M+ Deportes"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Switzerland",
@@ -5600,13 +5599,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Sky Sport NZ",
           "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
+            "Sky Sport 1 NZ"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Pacific Islands",
@@ -6969,13 +6967,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Sky Sport NZ",
           "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
+            "Sky Sport 1 NZ"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Pacific Islands",
