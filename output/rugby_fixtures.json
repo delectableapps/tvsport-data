@@ -1,7 +1,7 @@
 {
   "sport": "rugby_union",
-  "generated_at": "2026-12-24T09:50:06Z",
-  "lastUpdated": "2026-12-24T09:50:06Z",
+  "generated_at": "2026-12-25T08:34:21Z",
+  "lastUpdated": "2026-12-25T08:34:21Z",
   "fixture_count": 132,
   "competitions": [
     {
@@ -83,8 +83,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -96,8 +95,9 @@
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
+            "S4C Clic",
             "S4C Digital",
-            "S4C Sgorio Cymru"
+            "YouTube: S4C Chwaraeon"
           ],
           "type": "free_tv",
           "coverage": "live",
@@ -314,7 +314,8 @@
           "region": "UK",
           "broadcaster": "TNT Sports",
           "channels": [
-            "TNT Sports 1"
+            "TNT Sports 1",
+            "TNT Sports Ultimate UHD"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -682,7 +683,8 @@
           "region": "UK",
           "broadcaster": "TNT Sports",
           "channels": [
-            "TNT Sports 1"
+            "TNT Sports 1",
+            "TNT Sports Ultimate UHD"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -1051,8 +1053,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -1064,8 +1065,9 @@
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
+            "S4C Clic",
             "S4C Digital",
-            "S4C Sgorio Cymru"
+            "YouTube: S4C Chwaraeon"
           ],
           "type": "free_tv",
           "coverage": "live",
@@ -1270,8 +1272,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -1870,14 +1871,14 @@
         {
           "territory": "Italy",
           "region": "Europe",
-          "broadcaster": "DAZN Italy",
+          "broadcaster": "Sky Italia",
           "channels": [
-            "DAZN"
+            "Sky Sport Arena Italia"
           ],
-          "type": "streaming",
+          "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Nordics",
@@ -2039,8 +2040,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -4248,8 +4248,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -4465,7 +4464,8 @@
           "region": "UK",
           "broadcaster": "TNT Sports",
           "channels": [
-            "TNT Sports 1"
+            "TNT Sports 1",
+            "TNT Sports Ultimate UHD"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -5391,7 +5391,8 @@
           "region": "UK",
           "broadcaster": "TNT Sports",
           "channels": [
-            "TNT Sports 1"
+            "TNT Sports 1",
+            "TNT Sports Ultimate UHD"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -5746,8 +5747,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -5966,8 +5966,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -6016,14 +6015,14 @@
         {
           "territory": "Italy",
           "region": "Europe",
-          "broadcaster": "DAZN Italy",
+          "broadcaster": "Sky Italia",
           "channels": [
-            "DAZN"
+            "Sky Sport Arena Italia"
           ],
-          "type": "streaming",
+          "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Nordics",
@@ -6186,8 +6185,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -6767,6 +6765,19 @@
           "source": "liveonsat"
         },
         {
+          "territory": "United Kingdom",
+          "region": "UK",
+          "broadcaster": "TNT Sports",
+          "channels": [
+            "TNT Sports 1",
+            "TNT Sports Ultimate UHD"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Republic of Ireland",
           "region": "Europe",
           "broadcaster": "TNT Sports",
@@ -7089,7 +7100,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 27,
+      "broadcaster_count": 28,
       "source": "liveonsat",
       "needs_review": true
     },
@@ -8023,8 +8034,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -8229,8 +8239,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -8242,12 +8251,27 @@
           "region": "Europe",
           "broadcaster": "Premier Sports Ireland",
           "channels": [
-            "Premier Sports 1 Ireland"
+            "Premier Sports 1 Ireland",
+            "Premier Sports 2 Ireland",
+            "Premier Sports Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "TG4",
+          "channels": [
+            "TG4",
+            "TG4 Player"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
         },
         {
           "territory": "France",
@@ -8408,7 +8432,7 @@
           "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 15,
+      "broadcaster_count": 16,
       "source": "liveonsat",
       "needs_review": true
     },
@@ -11217,6 +11241,18 @@
         {
           "territory": "Republic of Ireland",
           "region": "Europe",
+          "broadcaster": "Premier Sports Ireland",
+          "channels": [
+            "Premier Sports 1 Ireland"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
           "broadcaster": "TG4",
           "channels": [
             "TG4 Ireland",
@@ -11386,7 +11422,7 @@
           "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 15,
+      "broadcaster_count": 16,
       "source": "liveonsat",
       "needs_review": true
     },
@@ -12125,8 +12161,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 2 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -12344,8 +12379,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -12357,7 +12391,9 @@
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
-            "S4C Sgorio Cymru"
+            "S4C Clic",
+            "S4C Digital",
+            "YouTube: S4C Chwaraeon"
           ],
           "type": "free_tv",
           "coverage": "live",
@@ -12369,12 +12405,27 @@
           "region": "Europe",
           "broadcaster": "Premier Sports Ireland",
           "channels": [
-            "Premier Sports 1 Ireland"
+            "Premier Sports 1 Ireland",
+            "Premier Sports 2 Ireland",
+            "Premier Sports Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "TG4",
+          "channels": [
+            "TG4",
+            "TG4 Player"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
         },
         {
           "territory": "France",
@@ -12535,7 +12586,7 @@
           "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 17,
+      "broadcaster_count": 18,
       "source": "liveonsat",
       "needs_review": true
     },
@@ -12562,8 +12613,7 @@
           "broadcaster": "Premier Sports",
           "channels": [
             "Premier Sports 1 UK",
-            "Premier Sports GB Player",
-            "Premier Sports Rugby UK"
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
@@ -13879,30 +13929,25 @@
           "region": "UK",
           "broadcaster": "Premier Sports",
           "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
+            "Premier Sports 2 UK",
+            "Premier Sports GB Player"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "4 matches per round + finals — not every match is shown in the UK"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
           "region": "Europe",
           "broadcaster": "Premier Sports Ireland",
           "channels": [
-            "Premier Sports 1 Ireland",
-            "Premier Sports 2 Ireland",
-            "Premier Sports Player"
+            "Premier Sports 2 Ireland"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Andorra",
@@ -14410,6 +14455,227 @@
       "needs_review": true
     },
     {
+      "id": "echc_DRA_BAY_2027-01-08",
+      "sport": "rugby_union",
+      "competition": "EPCR Challenge Cup",
+      "comp_code": "ECHC",
+      "home_team": "Dragons",
+      "away_team": "Bayonne",
+      "kickoff": "2027-01-08T20:00:00Z",
+      "matchday": 3,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": "Rodney Parade",
+      "status": "NS",
+      "is_blackout": false,
+      "uk_free_to_air": true,
+      "liveonsat_confirmed": true,
+      "broadcasters": [
+        {
+          "territory": "United Kingdom",
+          "region": "UK",
+          "broadcaster": "S4C",
+          "channels": [
+            "S4C Digital"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "Premier Sports Ireland",
+          "channels": [
+            "Premier Sports 1 Ireland",
+            "Premier Sports 2 Ireland",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Europe (other)",
+          "region": "Europe",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "beIN Sports",
+          "channels": [
+            "beIN Sports 1",
+            "beIN Sports 2",
+            "beIN Connect"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "France Télévisions",
+          "channels": [
+            "France 2",
+            "France 3",
+            "france.tv"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Italy",
+          "region": "Europe",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Canada",
+          "region": "Americas",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "United States",
+          "region": "Americas",
+          "broadcaster": "FloRugby",
+          "channels": [
+            "FloRugby.com"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Australia",
+          "region": "Asia-Pacific",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Australia",
+          "region": "Asia-Pacific",
+          "broadcaster": "Stan Sport",
+          "channels": [
+            "Stan Sport"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "New Zealand",
+          "region": "Asia-Pacific",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "New Zealand",
+          "region": "Asia-Pacific",
+          "broadcaster": "Sky Sport NZ",
+          "channels": [
+            "Sky Sport 1 NZ",
+            "Sky Sport Now"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Japan",
+          "region": "Asia",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "South Africa",
+          "region": "Sub-Saharan Africa",
+          "broadcaster": "SuperSport",
+          "channels": [
+            "SuperSport Rugby",
+            "SuperSport Grandstand",
+            "DStv Stream"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Rest of World",
+          "region": "International",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Worldwide (outside rights-holder territories)",
+          "region": "International",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "EPCR TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        }
+      ],
+      "broadcaster_count": 16
+    },
+    {
       "id": "echc_NEW_BEN_2027-01-08",
       "sport": "rugby_union",
       "competition": "EPCR Challenge Cup",
@@ -14646,229 +14912,6 @@
         }
       ],
       "broadcaster_count": 17,
-      "source": "liveonsat",
-      "needs_review": true
-    },
-    {
-      "id": "echc_DRA_BAY_2027-01-08",
-      "sport": "rugby_union",
-      "competition": "EPCR Challenge Cup",
-      "comp_code": "ECHC",
-      "home_team": "Dragons",
-      "away_team": "Bayonne",
-      "kickoff": "2027-01-08T20:00:00Z",
-      "matchday": 3,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "status": "",
-      "is_blackout": false,
-      "uk_free_to_air": true,
-      "liveonsat_confirmed": true,
-      "broadcasters": [
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "S4C",
-          "channels": [
-            "S4C Digital"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
-        },
-        {
-          "territory": "Republic of Ireland",
-          "region": "Europe",
-          "broadcaster": "Premier Sports Ireland",
-          "channels": [
-            "Premier Sports 1 Ireland",
-            "Premier Sports 2 Ireland",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Europe (other)",
-          "region": "Europe",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "beIN Sports",
-          "channels": [
-            "beIN Sports 1",
-            "beIN Sports 2",
-            "beIN Connect"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "France Télévisions",
-          "channels": [
-            "France 2",
-            "France 3",
-            "france.tv"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Italy",
-          "region": "Europe",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Canada",
-          "region": "Americas",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United States",
-          "region": "Americas",
-          "broadcaster": "FloRugby",
-          "channels": [
-            "FloRugby.com"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
-        },
-        {
-          "territory": "Australia",
-          "region": "Asia-Pacific",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Australia",
-          "region": "Asia-Pacific",
-          "broadcaster": "Stan Sport",
-          "channels": [
-            "Stan Sport"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "New Zealand",
-          "region": "Asia-Pacific",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "New Zealand",
-          "region": "Asia-Pacific",
-          "broadcaster": "Sky Sport NZ",
-          "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Japan",
-          "region": "Asia",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "South Africa",
-          "region": "Sub-Saharan Africa",
-          "broadcaster": "SuperSport",
-          "channels": [
-            "SuperSport Rugby",
-            "SuperSport Grandstand",
-            "DStv Stream"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Rest of World",
-          "region": "International",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Worldwide (outside rights-holder territories)",
-          "region": "International",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "EPCR TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
-        }
-      ],
-      "broadcaster_count": 16,
       "source": "liveonsat",
       "needs_review": true
     },
