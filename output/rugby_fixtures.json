@@ -1,7 +1,7 @@
 {
   "sport": "rugby_union",
-  "generated_at": "2026-12-31T10:10:05Z",
-  "lastUpdated": "2026-12-31T10:10:05Z",
+  "generated_at": "2027-01-01T09:18:04Z",
+  "lastUpdated": "2027-01-01T09:18:04Z",
   "fixture_count": 119,
   "competitions": [
     {
@@ -53,7 +53,7 @@
       "comp_code": "PREM",
       "home_team": "Gloucester",
       "away_team": "Bristol Bears",
-      "kickoff": "2027-01-01T15:45:00Z",
+      "kickoff": "2027-01-01T19:45:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -432,7 +432,7 @@
       "comp_code": "TOP14",
       "home_team": "La Rochelle",
       "away_team": "Pau",
-      "kickoff": "2027-01-02T09:30:00Z",
+      "kickoff": "2027-01-02T13:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -981,7 +981,7 @@
       "comp_code": "URC",
       "home_team": "Zebre",
       "away_team": "Glasgow Warriors",
-      "kickoff": "2027-01-02T11:00:00Z",
+      "kickoff": "2027-01-02T15:00:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -1186,7 +1186,7 @@
       "comp_code": "URC",
       "home_team": "Scarlets",
       "away_team": "Dragons",
-      "kickoff": "2027-01-02T11:00:00Z",
+      "kickoff": "2027-01-02T15:00:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -1406,7 +1406,7 @@
       "comp_code": "URC",
       "home_team": "Sharks",
       "away_team": "Lions",
-      "kickoff": "2027-01-02T11:00:00Z",
+      "kickoff": "2027-01-02T15:00:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -1614,7 +1614,7 @@
       "comp_code": "PREM",
       "home_team": "Saracens",
       "away_team": "Bath",
-      "kickoff": "2027-01-02T11:05:00Z",
+      "kickoff": "2027-01-02T15:05:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -1995,7 +1995,7 @@
       "comp_code": "TOP14",
       "home_team": "Stade Français",
       "away_team": "Castres",
-      "kickoff": "2027-01-02T11:35:00Z",
+      "kickoff": "2027-01-02T15:35:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -2548,7 +2548,7 @@
       "comp_code": "TOP14",
       "home_team": "Lyon",
       "away_team": "Racing 92",
-      "kickoff": "2027-01-02T11:35:00Z",
+      "kickoff": "2027-01-02T15:35:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -3102,7 +3102,7 @@
       "comp_code": "TOP14",
       "home_team": "Clermont",
       "away_team": "Vannes",
-      "kickoff": "2027-01-02T11:35:00Z",
+      "kickoff": "2027-01-02T15:35:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -3655,7 +3655,7 @@
       "comp_code": "TOP14",
       "home_team": "Bordeaux-Bègles",
       "away_team": "Perpignan",
-      "kickoff": "2027-01-02T11:35:00Z",
+      "kickoff": "2027-01-02T15:35:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -4204,7 +4204,7 @@
       "comp_code": "URC",
       "home_team": "Connacht",
       "away_team": "Munster",
-      "kickoff": "2027-01-02T13:15:00Z",
+      "kickoff": "2027-01-02T17:15:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -4423,7 +4423,7 @@
       "comp_code": "PREM",
       "home_team": "Leicester Tigers",
       "away_team": "Exeter Chiefs",
-      "kickoff": "2027-01-02T13:30:00Z",
+      "kickoff": "2027-01-02T17:30:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -4802,7 +4802,7 @@
       "comp_code": "PREM",
       "home_team": "Newcastle Red Bulls",
       "away_team": "Harlequins",
-      "kickoff": "2027-01-02T13:30:00Z",
+      "kickoff": "2027-01-02T17:30:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -5171,7 +5171,7 @@
       "comp_code": "URC",
       "home_team": "Edinburgh",
       "away_team": "Benetton",
-      "kickoff": "2027-01-02T13:30:00Z",
+      "kickoff": "2027-01-02T17:30:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -5376,7 +5376,7 @@
       "comp_code": "URC",
       "home_team": "Cardiff",
       "away_team": "Ospreys",
-      "kickoff": "2027-01-02T13:30:00Z",
+      "kickoff": "2027-01-02T17:30:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -5623,7 +5623,7 @@
       "comp_code": "URC",
       "home_team": "Leinster",
       "away_team": "Ulster",
-      "kickoff": "2027-01-02T15:45:00Z",
+      "kickoff": "2027-01-02T19:45:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -5829,7 +5829,7 @@
       "comp_code": "TOP14",
       "home_team": "Bayonne",
       "away_team": "Toulouse",
-      "kickoff": "2027-01-02T16:00:00Z",
+      "kickoff": "2027-01-02T20:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -6378,7 +6378,7 @@
       "comp_code": "URC",
       "home_team": "Stormers",
       "away_team": "Bulls",
-      "kickoff": "2027-01-03T10:00:00Z",
+      "kickoff": "2027-01-03T14:00:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -6583,7 +6583,7 @@
       "comp_code": "PREM",
       "home_team": "Northampton Saints",
       "away_team": "Sale Sharks",
-      "kickoff": "2027-01-03T11:00:00Z",
+      "kickoff": "2027-01-03T15:00:00Z",
       "matchday": 9,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -6961,7 +6961,7 @@
       "comp_code": "TOP14",
       "home_team": "Toulon",
       "away_team": "Montpellier",
-      "kickoff": "2027-01-03T16:05:00Z",
+      "kickoff": "2027-01-03T20:05:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -7522,247 +7522,7 @@
       "comp_code": "ECHC",
       "home_team": "Newcastle Red Bulls",
       "away_team": "Benetton",
-      "kickoff": "2027-01-08T16:00:00Z",
-      "matchday": 3,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": null,
-      "status": "",
-      "is_blackout": false,
-      "uk_free_to_air": false,
-      "liveonsat_confirmed": true,
-      "broadcasters": [
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "S4C",
-          "channels": [
-            "S4C",
-            "S4C Clic"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "Selected Welsh-region matches free-to-air"
-        },
-        {
-          "territory": "Republic of Ireland",
-          "region": "Europe",
-          "broadcaster": "Premier Sports Ireland",
-          "channels": [
-            "Premier Sports 1 Ireland",
-            "Premier Sports 2 Ireland",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Europe (other)",
-          "region": "Europe",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "beIN Sports",
-          "channels": [
-            "beIN Sports 1",
-            "beIN Sports 2",
-            "beIN Connect"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "France Télévisions",
-          "channels": [
-            "France 2",
-            "France 3",
-            "france.tv"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Italy",
-          "region": "Europe",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Canada",
-          "region": "Americas",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United States",
-          "region": "Americas",
-          "broadcaster": "FloRugby",
-          "channels": [
-            "FloRugby.com"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
-        },
-        {
-          "territory": "Australia",
-          "region": "Asia-Pacific",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Australia",
-          "region": "Asia-Pacific",
-          "broadcaster": "Stan Sport",
-          "channels": [
-            "Stan Sport"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "New Zealand",
-          "region": "Asia-Pacific",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "New Zealand",
-          "region": "Asia-Pacific",
-          "broadcaster": "Sky Sport NZ",
-          "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Japan",
-          "region": "Asia",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "South Africa",
-          "region": "Sub-Saharan Africa",
-          "broadcaster": "SuperSport",
-          "channels": [
-            "SuperSport Rugby",
-            "SuperSport Grandstand",
-            "DStv Stream"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Rest of World",
-          "region": "International",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "epcrugby.tv"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Worldwide (outside rights-holder territories)",
-          "region": "International",
-          "broadcaster": "EPCR TV",
-          "channels": [
-            "EPCR TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "high",
-          "source": "liveonsat"
-        }
-      ],
-      "broadcaster_count": 17,
-      "source": "liveonsat",
-      "needs_review": true
-    },
-    {
-      "id": "ecc_GLA_LEI_2027-01-08",
-      "sport": "rugby_union",
-      "competition": "Investec Champions Cup",
-      "comp_code": "ECC",
-      "home_team": "Glasgow Warriors",
-      "away_team": "Leicester Tigers",
-      "kickoff": "2027-01-08T16:00:00Z",
+      "kickoff": "2027-01-08T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -8006,11 +7766,234 @@
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "venue": "Rodney Parade",
-      "status": "NS",
+      "venue": null,
+      "status": "",
+      "is_blackout": false,
+      "uk_free_to_air": true,
+      "liveonsat_confirmed": true,
+      "broadcasters": [
+        {
+          "territory": "United Kingdom",
+          "region": "UK",
+          "broadcaster": "S4C",
+          "channels": [
+            "S4C Digital"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "Premier Sports Ireland",
+          "channels": [
+            "Premier Sports 1 Ireland",
+            "Premier Sports 2 Ireland",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Europe (other)",
+          "region": "Europe",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "beIN Sports",
+          "channels": [
+            "beIN Sports 1",
+            "beIN Sports 2",
+            "beIN Connect"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "France Télévisions",
+          "channels": [
+            "France 2",
+            "France 3",
+            "france.tv"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Italy",
+          "region": "Europe",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Canada",
+          "region": "Americas",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "United States",
+          "region": "Americas",
+          "broadcaster": "FloRugby",
+          "channels": [
+            "FloRugby.com"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Australia",
+          "region": "Asia-Pacific",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Australia",
+          "region": "Asia-Pacific",
+          "broadcaster": "Stan Sport",
+          "channels": [
+            "Stan Sport"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "New Zealand",
+          "region": "Asia-Pacific",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "New Zealand",
+          "region": "Asia-Pacific",
+          "broadcaster": "Sky Sport NZ",
+          "channels": [
+            "Sky Sport 1 NZ",
+            "Sky Sport Now"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Japan",
+          "region": "Asia",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "South Africa",
+          "region": "Sub-Saharan Africa",
+          "broadcaster": "SuperSport",
+          "channels": [
+            "SuperSport Rugby",
+            "SuperSport Grandstand",
+            "DStv Stream"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Rest of World",
+          "region": "International",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "epcrugby.tv"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Worldwide (outside rights-holder territories)",
+          "region": "International",
+          "broadcaster": "EPCR TV",
+          "channels": [
+            "EPCR TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        }
+      ],
+      "broadcaster_count": 16,
+      "source": "liveonsat",
+      "needs_review": true
+    },
+    {
+      "id": "ecc_GLA_LEI_2027-01-08",
+      "sport": "rugby_union",
+      "competition": "Investec Champions Cup",
+      "comp_code": "ECC",
+      "home_team": "Glasgow Warriors",
+      "away_team": "Leicester Tigers",
+      "kickoff": "2027-01-08T20:00:00Z",
+      "matchday": 3,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": null,
+      "status": "",
       "is_blackout": false,
       "uk_free_to_air": false,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -8122,14 +8105,14 @@
         {
           "territory": "United States",
           "region": "Americas",
-          "broadcaster": "FloRugby (FloSports)",
+          "broadcaster": "FloRugby",
           "channels": [
-            "FloRugby"
+            "FloRugby.com"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Australia",
@@ -8223,16 +8206,17 @@
           "region": "International",
           "broadcaster": "EPCR TV",
           "channels": [
-            "epcrugby.tv"
+            "EPCR TV"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "epcrugby.tv"
+          "confidence": "high",
+          "source": "liveonsat"
         }
       ],
-      "broadcaster_count": 17
+      "broadcaster_count": 17,
+      "source": "liveonsat",
+      "needs_review": true
     },
     {
       "id": "echc_TOU_OSP_2027-01-09",
@@ -8241,7 +8225,7 @@
       "comp_code": "ECHC",
       "home_team": "Toulon",
       "away_team": "Ospreys",
-      "kickoff": "2027-01-09T09:00:00Z",
+      "kickoff": "2027-01-09T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -8481,7 +8465,7 @@
       "comp_code": "ECHC",
       "home_team": "Sharks",
       "away_team": "Castres",
-      "kickoff": "2027-01-09T09:00:00Z",
+      "kickoff": "2027-01-09T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -8721,7 +8705,7 @@
       "comp_code": "ECHC",
       "home_team": "Edinburgh",
       "away_team": "Harlequins",
-      "kickoff": "2027-01-09T09:00:00Z",
+      "kickoff": "2027-01-09T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -8961,7 +8945,7 @@
       "comp_code": "ECC",
       "home_team": "Gloucester",
       "away_team": "Stormers",
-      "kickoff": "2027-01-09T09:00:00Z",
+      "kickoff": "2027-01-09T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -9201,7 +9185,7 @@
       "comp_code": "ECC",
       "home_team": "Exeter Chiefs",
       "away_team": "La Rochelle",
-      "kickoff": "2027-01-09T11:15:00Z",
+      "kickoff": "2027-01-09T15:15:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -9441,7 +9425,7 @@
       "comp_code": "ECC",
       "home_team": "Bulls",
       "away_team": "Bath",
-      "kickoff": "2027-01-09T11:15:00Z",
+      "kickoff": "2027-01-09T15:15:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -9681,7 +9665,7 @@
       "comp_code": "ECC",
       "home_team": "Montpellier",
       "away_team": "Northampton Saints",
-      "kickoff": "2027-01-09T13:30:00Z",
+      "kickoff": "2027-01-09T17:30:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -9921,7 +9905,7 @@
       "comp_code": "ECC",
       "home_team": "Leinster",
       "away_team": "Pau",
-      "kickoff": "2027-01-09T13:30:00Z",
+      "kickoff": "2027-01-09T17:30:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -10161,7 +10145,7 @@
       "comp_code": "ECHC",
       "home_team": "Scarlets",
       "away_team": "Lyon",
-      "kickoff": "2027-01-09T16:00:00Z",
+      "kickoff": "2027-01-09T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -10384,7 +10368,7 @@
       "comp_code": "ECC",
       "home_team": "Stade Français",
       "away_team": "Cardiff",
-      "kickoff": "2027-01-09T16:00:00Z",
+      "kickoff": "2027-01-09T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -10624,7 +10608,7 @@
       "comp_code": "ECC",
       "home_team": "Connacht",
       "away_team": "Toulouse",
-      "kickoff": "2027-01-09T16:00:00Z",
+      "kickoff": "2027-01-09T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -10864,7 +10848,7 @@
       "comp_code": "ECHC",
       "home_team": "Vannes",
       "away_team": "Black Lion",
-      "kickoff": "2027-01-10T09:00:00Z",
+      "kickoff": "2027-01-10T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -11104,7 +11088,7 @@
       "comp_code": "ECHC",
       "home_team": "Perpignan",
       "away_team": "Ulster",
-      "kickoff": "2027-01-10T09:00:00Z",
+      "kickoff": "2027-01-10T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -11344,7 +11328,7 @@
       "comp_code": "ECC",
       "home_team": "Racing 92",
       "away_team": "Bristol Bears",
-      "kickoff": "2027-01-10T09:00:00Z",
+      "kickoff": "2027-01-10T13:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -11584,7 +11568,7 @@
       "comp_code": "ECC",
       "home_team": "Saracens",
       "away_team": "Lions",
-      "kickoff": "2027-01-10T11:15:00Z",
+      "kickoff": "2027-01-10T15:15:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -11824,7 +11808,7 @@
       "comp_code": "ECC",
       "home_team": "Bordeaux-Bègles",
       "away_team": "Munster",
-      "kickoff": "2027-01-10T11:15:00Z",
+      "kickoff": "2027-01-10T15:15:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -12064,7 +12048,7 @@
       "comp_code": "ECHC",
       "home_team": "Zebre",
       "away_team": "Cheetahs",
-      "kickoff": "2027-01-10T13:30:00Z",
+      "kickoff": "2027-01-10T17:30:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -12304,7 +12288,7 @@
       "comp_code": "ECC",
       "home_team": "Sale Sharks",
       "away_team": "Clermont",
-      "kickoff": "2027-01-10T13:30:00Z",
+      "kickoff": "2027-01-10T17:30:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -12544,7 +12528,7 @@
       "comp_code": "ECHC",
       "home_team": "Harlequins",
       "away_team": "Toulon",
-      "kickoff": "2027-01-15T16:00:00Z",
+      "kickoff": "2027-01-15T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -12784,7 +12768,7 @@
       "comp_code": "ECC",
       "home_team": "Northampton Saints",
       "away_team": "Bulls",
-      "kickoff": "2027-01-15T16:00:00Z",
+      "kickoff": "2027-01-15T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13024,7 +13008,7 @@
       "comp_code": "ECC",
       "home_team": "Cardiff",
       "away_team": "Montpellier",
-      "kickoff": "2027-01-15T16:00:00Z",
+      "kickoff": "2027-01-15T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13264,7 +13248,7 @@
       "comp_code": "ECHC",
       "home_team": "Bayonne",
       "away_team": "Zebre",
-      "kickoff": "2027-01-16T09:00:00Z",
+      "kickoff": "2027-01-16T13:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13504,7 +13488,7 @@
       "comp_code": "ECC",
       "home_team": "Pau",
       "away_team": "Sale Sharks",
-      "kickoff": "2027-01-16T09:00:00Z",
+      "kickoff": "2027-01-16T13:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13744,7 +13728,7 @@
       "comp_code": "ECC",
       "home_team": "Lions",
       "away_team": "Exeter Chiefs",
-      "kickoff": "2027-01-16T09:00:00Z",
+      "kickoff": "2027-01-16T13:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13984,7 +13968,7 @@
       "comp_code": "ECHC",
       "home_team": "Ulster",
       "away_team": "Dragons",
-      "kickoff": "2027-01-16T11:15:00Z",
+      "kickoff": "2027-01-16T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -14224,7 +14208,7 @@
       "comp_code": "ECHC",
       "home_team": "Castres",
       "away_team": "Scarlets",
-      "kickoff": "2027-01-16T11:15:00Z",
+      "kickoff": "2027-01-16T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -14464,7 +14448,7 @@
       "comp_code": "ECC",
       "home_team": "Bristol Bears",
       "away_team": "Bordeaux-Bègles",
-      "kickoff": "2027-01-16T11:15:00Z",
+      "kickoff": "2027-01-16T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -14704,7 +14688,7 @@
       "comp_code": "ECC",
       "home_team": "Stormers",
       "away_team": "Racing 92",
-      "kickoff": "2027-01-16T11:15:00Z",
+      "kickoff": "2027-01-16T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -14944,7 +14928,7 @@
       "comp_code": "ECHC",
       "home_team": "Benetton",
       "away_team": "Sharks",
-      "kickoff": "2027-01-16T13:30:00Z",
+      "kickoff": "2027-01-16T17:30:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -15184,7 +15168,7 @@
       "comp_code": "ECC",
       "home_team": "Munster",
       "away_team": "Gloucester",
-      "kickoff": "2027-01-16T13:30:00Z",
+      "kickoff": "2027-01-16T17:30:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -15424,7 +15408,7 @@
       "comp_code": "ECC",
       "home_team": "La Rochelle",
       "away_team": "Connacht",
-      "kickoff": "2027-01-16T13:30:00Z",
+      "kickoff": "2027-01-16T17:30:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -15664,7 +15648,7 @@
       "comp_code": "ECHC",
       "home_team": "Ospreys",
       "away_team": "Vannes",
-      "kickoff": "2027-01-16T16:00:00Z",
+      "kickoff": "2027-01-16T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -15904,7 +15888,7 @@
       "comp_code": "ECC",
       "home_team": "Leicester Tigers",
       "away_team": "Leinster",
-      "kickoff": "2027-01-16T16:00:00Z",
+      "kickoff": "2027-01-16T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16144,7 +16128,7 @@
       "comp_code": "ECC",
       "home_team": "Clermont",
       "away_team": "Glasgow Warriors",
-      "kickoff": "2027-01-16T16:00:00Z",
+      "kickoff": "2027-01-16T20:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16384,7 +16368,7 @@
       "comp_code": "ECHC",
       "home_team": "Lyon",
       "away_team": "Newcastle Red Bulls",
-      "kickoff": "2027-01-17T09:00:00Z",
+      "kickoff": "2027-01-17T13:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16624,7 +16608,7 @@
       "comp_code": "ECHC",
       "home_team": "Black Lion",
       "away_team": "Edinburgh",
-      "kickoff": "2027-01-17T09:00:00Z",
+      "kickoff": "2027-01-17T13:00:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16864,7 +16848,7 @@
       "comp_code": "ECHC",
       "home_team": "Cheetahs",
       "away_team": "Perpignan",
-      "kickoff": "2027-01-17T11:15:00Z",
+      "kickoff": "2027-01-17T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17104,7 +17088,7 @@
       "comp_code": "ECC",
       "home_team": "Toulouse",
       "away_team": "Saracens",
-      "kickoff": "2027-01-17T11:15:00Z",
+      "kickoff": "2027-01-17T15:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17344,7 +17328,7 @@
       "comp_code": "ECC",
       "home_team": "Bath",
       "away_team": "Stade Français",
-      "kickoff": "2027-01-17T13:30:00Z",
+      "kickoff": "2027-01-17T17:30:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17584,7 +17568,7 @@
       "comp_code": "PREM",
       "home_team": "Harlequins",
       "away_team": "Gloucester",
-      "kickoff": "2027-01-22T15:45:00Z",
+      "kickoff": "2027-01-22T19:45:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17941,7 +17925,7 @@
       "comp_code": "URC",
       "home_team": "Glasgow Warriors",
       "away_team": "Scarlets",
-      "kickoff": "2027-01-22T15:45:00Z",
+      "kickoff": "2027-01-22T19:45:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -18194,7 +18178,7 @@
       "comp_code": "URC",
       "home_team": "Ulster",
       "away_team": "Sharks",
-      "kickoff": "2027-01-22T15:45:00Z",
+      "kickoff": "2027-01-22T19:45:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -18447,7 +18431,7 @@
       "comp_code": "URC",
       "home_team": "Lions",
       "away_team": "Zebre",
-      "kickoff": "2027-01-23T08:45:00Z",
+      "kickoff": "2027-01-23T12:45:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -18700,7 +18684,7 @@
       "comp_code": "PREM",
       "home_team": "Bath",
       "away_team": "Northampton Saints",
-      "kickoff": "2027-01-23T10:00:00Z",
+      "kickoff": "2027-01-23T14:00:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -19057,7 +19041,7 @@
       "comp_code": "PREM",
       "home_team": "Exeter Chiefs",
       "away_team": "Bristol Bears",
-      "kickoff": "2027-01-23T11:00:00Z",
+      "kickoff": "2027-01-23T15:00:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -19414,7 +19398,7 @@
       "comp_code": "URC",
       "home_team": "Ospreys",
       "away_team": "Edinburgh",
-      "kickoff": "2027-01-23T11:00:00Z",
+      "kickoff": "2027-01-23T15:00:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -19667,7 +19651,7 @@
       "comp_code": "URC",
       "home_team": "Stormers",
       "away_team": "Cardiff",
-      "kickoff": "2027-01-23T11:00:00Z",
+      "kickoff": "2027-01-23T15:00:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -19920,7 +19904,7 @@
       "comp_code": "PREM",
       "home_team": "Sale Sharks",
       "away_team": "Leicester Tigers",
-      "kickoff": "2027-01-23T12:15:00Z",
+      "kickoff": "2027-01-23T16:15:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -20277,7 +20261,7 @@
       "comp_code": "PREM",
       "home_team": "Newcastle Red Bulls",
       "away_team": "Saracens",
-      "kickoff": "2027-01-23T13:30:00Z",
+      "kickoff": "2027-01-23T17:30:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -20634,7 +20618,7 @@
       "comp_code": "URC",
       "home_team": "Leinster",
       "away_team": "Dragons",
-      "kickoff": "2027-01-23T13:30:00Z",
+      "kickoff": "2027-01-23T17:30:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -20887,7 +20871,7 @@
       "comp_code": "URC",
       "home_team": "Benetton",
       "away_team": "Bulls",
-      "kickoff": "2027-01-23T13:30:00Z",
+      "kickoff": "2027-01-23T17:30:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -21140,7 +21124,7 @@
       "comp_code": "URC",
       "home_team": "Munster",
       "away_team": "Connacht",
-      "kickoff": "2027-01-23T15:45:00Z",
+      "kickoff": "2027-01-23T19:45:00Z",
       "matchday": 10,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -21379,7 +21363,7 @@
       "comp_code": "URC",
       "home_team": "Dragons",
       "away_team": "Munster",
-      "kickoff": "2027-01-29T15:45:00Z",
+      "kickoff": "2027-01-29T19:45:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -21632,7 +21616,7 @@
       "comp_code": "URC",
       "home_team": "Glasgow Warriors",
       "away_team": "Ospreys",
-      "kickoff": "2027-01-29T15:45:00Z",
+      "kickoff": "2027-01-29T19:45:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -21885,7 +21869,7 @@
       "comp_code": "URC",
       "home_team": "Lions",
       "away_team": "Cardiff",
-      "kickoff": "2027-01-30T08:45:00Z",
+      "kickoff": "2027-01-30T12:45:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -22138,7 +22122,7 @@
       "comp_code": "URC",
       "home_team": "Scarlets",
       "away_team": "Edinburgh",
-      "kickoff": "2027-01-30T11:00:00Z",
+      "kickoff": "2027-01-30T15:00:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -22391,7 +22375,7 @@
       "comp_code": "URC",
       "home_team": "Stormers",
       "away_team": "Zebre",
-      "kickoff": "2027-01-30T11:00:00Z",
+      "kickoff": "2027-01-30T15:00:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -22644,7 +22628,7 @@
       "comp_code": "URC",
       "home_team": "Leinster",
       "away_team": "Bulls",
-      "kickoff": "2027-01-30T13:30:00Z",
+      "kickoff": "2027-01-30T17:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -22897,7 +22881,7 @@
       "comp_code": "URC",
       "home_team": "Connacht",
       "away_team": "Ulster",
-      "kickoff": "2027-01-30T15:45:00Z",
+      "kickoff": "2027-01-30T19:45:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -23150,7 +23134,7 @@
       "comp_code": "URC",
       "home_team": "Benetton",
       "away_team": "Sharks",
-      "kickoff": "2027-01-30T15:45:00Z",
+      "kickoff": "2027-01-30T19:45:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -23403,7 +23387,7 @@
       "comp_code": "SIXN",
       "home_team": "Ireland U-20",
       "away_team": "England U-20",
-      "kickoff": "2027-02-05T14:10:00Z",
+      "kickoff": "2027-02-05T18:10:00Z",
       "matchday": 1,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -24341,7 +24325,7 @@
       "comp_code": "SIXN",
       "home_team": "France U-20",
       "away_team": "Wales U-20",
-      "kickoff": "2027-02-05T14:10:00Z",
+      "kickoff": "2027-02-05T18:10:00Z",
       "matchday": 1,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -25291,7 +25275,7 @@
       "comp_code": "SIXN",
       "home_team": "Scotland U-20",
       "away_team": "Italy U-20",
-      "kickoff": "2027-02-05T15:45:00Z",
+      "kickoff": "2027-02-05T19:45:00Z",
       "matchday": 1,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -26237,34 +26221,23 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "ITV",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "ITV 1 England",
+            "ITV X",
+            "STV Player",
+            "STV Scotland",
+            "UTV Northern Ireland"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -26719,12 +26692,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -26838,12 +26811,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -27052,6 +27025,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -27188,7 +27173,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -27657,12 +27642,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -27776,12 +27761,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -27990,6 +27975,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -28109,7 +28106,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 70
+      "broadcaster_count": 71
     },
     {
       "id": "sixn_FRA_WAL_2027-02-06",
@@ -28126,34 +28123,20 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
-          "broadcaster": "ITV",
+          "broadcaster": "S4C",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "S4C Clic",
+            "S4C Digital"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -28608,12 +28591,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -28727,12 +28710,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -28939,6 +28922,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -29583,7 +29578,7 @@
       "comp_code": "SIXN",
       "home_team": "Scotland U-20",
       "away_team": "Wales U-20",
-      "kickoff": "2027-02-12T15:15:00Z",
+      "kickoff": "2027-02-12T19:15:00Z",
       "matchday": 2,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -30533,7 +30528,7 @@
       "comp_code": "SIXN",
       "home_team": "Italy U-20",
       "away_team": "Ireland U-20",
-      "kickoff": "2027-02-12T15:45:00Z",
+      "kickoff": "2027-02-12T19:45:00Z",
       "matchday": 2,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -31471,7 +31466,7 @@
       "comp_code": "SIXN",
       "home_team": "England U-20",
       "away_team": "France U-20",
-      "kickoff": "2027-02-12T16:00:00Z",
+      "kickoff": "2027-02-12T20:00:00Z",
       "matchday": 2,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -33188,7 +33183,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -33670,12 +33665,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -33789,12 +33784,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -34001,6 +33996,967 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Morocco",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Oman",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Qatar",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Saudi Arabia",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Tunisia",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "UAE",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "South Africa",
+          "region": "Sub-Saharan Africa",
+          "broadcaster": "SuperSport",
+          "channels": [
+            "SuperSport Rugby",
+            "SuperSport Grandstand",
+            "DStv Stream"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Sub-Saharan Africa",
+          "region": "Sub-Saharan Africa",
+          "broadcaster": "SuperSport",
+          "channels": [
+            "SuperSport Rugby",
+            "SuperSport Grandstand",
+            "DStv Stream"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Sub-Saharan Africa",
+          "region": "Sub-Saharan Africa",
+          "broadcaster": "TV5MONDE",
+          "channels": [
+            "TV5MONDE (free-to-air, select matches)",
+            "TV5MONDEplus"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        }
+      ],
+      "broadcaster_count": 72
+    },
+    {
+      "id": "sixn_SCO_WAL_2027-02-13",
+      "sport": "rugby_union",
+      "competition": "Six Nations",
+      "comp_code": "SIXN",
+      "home_team": "Scotland",
+      "away_team": "Wales",
+      "kickoff": "2027-02-13T16:40:00Z",
+      "matchday": 2,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "venue": "Murrayfield",
+      "status": "NS",
+      "is_blackout": false,
+      "uk_free_to_air": true,
+      "liveonsat_confirmed": true,
+      "broadcasters": [
+        {
+          "territory": "United Kingdom",
+          "region": "UK",
+          "broadcaster": "S4C",
+          "channels": [
+            "S4C Clic",
+            "S4C Digital"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "RTÉ",
+          "channels": [
+            "RTÉ 2",
+            "RTÉ Player"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Republic of Ireland",
+          "region": "Europe",
+          "broadcaster": "Virgin Media",
+          "channels": [
+            "Virgin Media One",
+            "Virgin Media Two",
+            "Virgin Media Play"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Austria",
+          "region": "Europe",
+          "broadcaster": "MoreThanSportsTV",
+          "channels": [
+            "MoreThanSports TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Belgium",
+          "region": "Europe",
+          "broadcaster": "Telenet",
+          "channels": [
+            "Telenet"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Bulgaria",
+          "region": "Europe",
+          "broadcaster": "A1",
+          "channels": [
+            "A1"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Croatia",
+          "region": "Europe",
+          "broadcaster": "Zonasports",
+          "channels": [
+            "Zonasports"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Czechia",
+          "region": "Europe",
+          "broadcaster": "Nova",
+          "channels": [
+            "Nova"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Estonia",
+          "region": "Europe",
+          "broadcaster": "TV3",
+          "channels": [
+            "TV3"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "France Télévisions",
+          "channels": [
+            "France 2",
+            "France 3",
+            "france.tv"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "France",
+          "region": "Europe",
+          "broadcaster": "TF1",
+          "channels": [
+            "TF1",
+            "TF1+"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Georgia",
+          "region": "Europe",
+          "broadcaster": "Georgian Rugby Union (GRU)",
+          "channels": [
+            "Georgian Rugby Union (GRU)"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Germany",
+          "region": "Europe",
+          "broadcaster": "MoreThanSportsTV",
+          "channels": [
+            "MoreThanSports TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Italy",
+          "region": "Europe",
+          "broadcaster": "Sky Italia",
+          "channels": [
+            "Sky Sport Arena",
+            "Sky Sport Uno",
+            "NOW"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Italy",
+          "region": "Europe",
+          "broadcaster": "RAI/TV8",
+          "channels": [
+            "TV8",
+            "RaiPlay"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Latvia",
+          "region": "Europe",
+          "broadcaster": "TV3",
+          "channels": [
+            "TV3"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Liechtenstein",
+          "region": "Europe",
+          "broadcaster": "MoreThanSportsTV",
+          "channels": [
+            "MoreThanSports TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Lithuania",
+          "region": "Europe",
+          "broadcaster": "TV3",
+          "channels": [
+            "TV3"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Luxembourg",
+          "region": "Europe",
+          "broadcaster": "MoreThanSportsTV",
+          "channels": [
+            "MoreThanSports TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Malta",
+          "region": "Europe",
+          "broadcaster": "GO",
+          "channels": [
+            "GO"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Portugal",
+          "region": "Europe",
+          "broadcaster": "Sport TV",
+          "channels": [
+            "Sport TV"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Romania",
+          "region": "Europe",
+          "broadcaster": "Digi",
+          "channels": [
+            "Digi"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Slovakia",
+          "region": "Europe",
+          "broadcaster": "Nova",
+          "channels": [
+            "Nova"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Spain",
+          "region": "Europe",
+          "broadcaster": "Movistar",
+          "channels": [
+            "Movistar Plus+",
+            "M+ Deportes"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Switzerland",
+          "region": "Europe",
+          "broadcaster": "MoreThanSportsTV",
+          "channels": [
+            "MoreThanSports TV"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Argentina",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Brazil",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Canada",
+          "region": "Americas",
+          "broadcaster": "Premier Sports Canada (OTT)",
+          "channels": [
+            "Premier Sports Canada (OTT)"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Canada",
+          "region": "Americas",
+          "broadcaster": "DAZN",
+          "channels": [
+            "DAZN"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Caribbean",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Chile",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Colombia",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Mexico",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Peru",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "United States",
+          "region": "Americas",
+          "broadcaster": "NBC Sports / Peacock",
+          "channels": [
+            "Peacock",
+            "NBC",
+            "CNBC"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Uruguay",
+          "region": "Americas",
+          "broadcaster": "ESPN Sur",
+          "channels": [
+            "ESPN",
+            "ESPN 2",
+            "Disney+"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Australia",
+          "region": "Asia-Pacific",
+          "broadcaster": "Stan Sport",
+          "channels": [
+            "Stan Sport Australia"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Fiji",
+          "region": "Asia-Pacific",
+          "broadcaster": "FBC",
+          "channels": [
+            "FBC TV"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Fiji",
+          "region": "Asia-Pacific",
+          "broadcaster": "Digicel",
+          "channels": [
+            "Digicel Sports"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "New Zealand",
+          "region": "Asia-Pacific",
+          "broadcaster": "Sky Sport NZ",
+          "channels": [
+            "Sky Sport 1 NZ",
+            "Sky Sport Now"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Pacific Islands",
+          "region": "Asia-Pacific",
+          "broadcaster": "Digicel",
+          "channels": [
+            "Digicel Sports"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Pacific Islands",
+          "region": "Asia-Pacific",
+          "broadcaster": "TV5MONDE",
+          "channels": [
+            "TV5MONDE (free-to-air, select matches)",
+            "TV5MONDEplus"
+          ],
+          "type": "free_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Hong Kong",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "India",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Indonesia",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Japan",
+          "region": "Asia",
+          "broadcaster": "WOWOW",
+          "channels": [
+            "WOWOW Japan"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
+          "territory": "Malaysia",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Philippines",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Singapore",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "South Korea",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Taiwan",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Thailand",
+          "region": "Asia",
+          "broadcaster": "Premier Sports",
+          "channels": [
+            "Premier Sports 1",
+            "Premier Sports 2",
+            "Premier Sports Rugby",
+            "Premier Sports Player"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Algeria",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Bahrain",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Egypt",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Iraq",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Israel",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "Sport 5",
+          "channels": [
+            "Sport 5"
+          ],
+          "type": "pay_tv",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Jordan",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Kuwait",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Lebanon",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Libya",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "TOD",
+            "Starzplay"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "medium",
+          "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -34125,944 +35081,6 @@
       "broadcaster_count": 71
     },
     {
-      "id": "sixn_SCO_WAL_2027-02-13",
-      "sport": "rugby_union",
-      "competition": "Six Nations",
-      "comp_code": "SIXN",
-      "home_team": "Scotland",
-      "away_team": "Wales",
-      "kickoff": "2027-02-13T16:40:00Z",
-      "matchday": 2,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "venue": "Murrayfield",
-      "status": "NS",
-      "is_blackout": false,
-      "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
-      "broadcasters": [
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "BBC",
-          "channels": [
-            "BBC One",
-            "BBC Two",
-            "BBC iPlayer"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Republic of Ireland",
-          "region": "Europe",
-          "broadcaster": "RTÉ",
-          "channels": [
-            "RTÉ 2",
-            "RTÉ Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Republic of Ireland",
-          "region": "Europe",
-          "broadcaster": "Virgin Media",
-          "channels": [
-            "Virgin Media One",
-            "Virgin Media Two",
-            "Virgin Media Play"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Austria",
-          "region": "Europe",
-          "broadcaster": "MoreThanSportsTV",
-          "channels": [
-            "MoreThanSports TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Belgium",
-          "region": "Europe",
-          "broadcaster": "Telenet",
-          "channels": [
-            "Telenet"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Bulgaria",
-          "region": "Europe",
-          "broadcaster": "A1",
-          "channels": [
-            "A1"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Croatia",
-          "region": "Europe",
-          "broadcaster": "Zonasports",
-          "channels": [
-            "Zonasports"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Czechia",
-          "region": "Europe",
-          "broadcaster": "Nova",
-          "channels": [
-            "Nova"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Estonia",
-          "region": "Europe",
-          "broadcaster": "TV3",
-          "channels": [
-            "TV3"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "France Télévisions",
-          "channels": [
-            "France 2",
-            "France 3",
-            "france.tv"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "France",
-          "region": "Europe",
-          "broadcaster": "TF1",
-          "channels": [
-            "TF1",
-            "TF1+"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Georgia",
-          "region": "Europe",
-          "broadcaster": "Georgian Rugby Union (GRU)",
-          "channels": [
-            "Georgian Rugby Union (GRU)"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Germany",
-          "region": "Europe",
-          "broadcaster": "MoreThanSportsTV",
-          "channels": [
-            "MoreThanSports TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Italy",
-          "region": "Europe",
-          "broadcaster": "Sky Italia",
-          "channels": [
-            "Sky Sport Arena",
-            "Sky Sport Uno",
-            "NOW"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Italy",
-          "region": "Europe",
-          "broadcaster": "RAI/TV8",
-          "channels": [
-            "TV8",
-            "RaiPlay"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Latvia",
-          "region": "Europe",
-          "broadcaster": "TV3",
-          "channels": [
-            "TV3"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Liechtenstein",
-          "region": "Europe",
-          "broadcaster": "MoreThanSportsTV",
-          "channels": [
-            "MoreThanSports TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Lithuania",
-          "region": "Europe",
-          "broadcaster": "TV3",
-          "channels": [
-            "TV3"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Luxembourg",
-          "region": "Europe",
-          "broadcaster": "MoreThanSportsTV",
-          "channels": [
-            "MoreThanSports TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Malta",
-          "region": "Europe",
-          "broadcaster": "GO",
-          "channels": [
-            "GO"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Portugal",
-          "region": "Europe",
-          "broadcaster": "Sport TV",
-          "channels": [
-            "Sport TV"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Romania",
-          "region": "Europe",
-          "broadcaster": "Digi",
-          "channels": [
-            "Digi"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Slovakia",
-          "region": "Europe",
-          "broadcaster": "Nova",
-          "channels": [
-            "Nova"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Spain",
-          "region": "Europe",
-          "broadcaster": "Movistar",
-          "channels": [
-            "Movistar Plus+",
-            "M+ Deportes"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Switzerland",
-          "region": "Europe",
-          "broadcaster": "MoreThanSportsTV",
-          "channels": [
-            "MoreThanSports TV"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Argentina",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Brazil",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Canada",
-          "region": "Americas",
-          "broadcaster": "Premier Sports Canada (OTT)",
-          "channels": [
-            "Premier Sports Canada (OTT)"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Canada",
-          "region": "Americas",
-          "broadcaster": "DAZN",
-          "channels": [
-            "DAZN"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Caribbean",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Chile",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Colombia",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Mexico",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Peru",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United States",
-          "region": "Americas",
-          "broadcaster": "NBC Sports / Peacock",
-          "channels": [
-            "Peacock",
-            "NBC",
-            "CNBC"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Uruguay",
-          "region": "Americas",
-          "broadcaster": "ESPN Sur",
-          "channels": [
-            "ESPN",
-            "ESPN 2",
-            "Disney+"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Australia",
-          "region": "Asia-Pacific",
-          "broadcaster": "Stan Sport",
-          "channels": [
-            "Stan Sport"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Fiji",
-          "region": "Asia-Pacific",
-          "broadcaster": "FBC",
-          "channels": [
-            "FBC TV"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Fiji",
-          "region": "Asia-Pacific",
-          "broadcaster": "Digicel",
-          "channels": [
-            "Digicel Sports"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "New Zealand",
-          "region": "Asia-Pacific",
-          "broadcaster": "Sky Sport NZ",
-          "channels": [
-            "Sky Sport 1 NZ",
-            "Sky Sport Now"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Pacific Islands",
-          "region": "Asia-Pacific",
-          "broadcaster": "Digicel",
-          "channels": [
-            "Digicel Sports"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Pacific Islands",
-          "region": "Asia-Pacific",
-          "broadcaster": "TV5MONDE",
-          "channels": [
-            "TV5MONDE (free-to-air, select matches)",
-            "TV5MONDEplus"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Hong Kong",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "India",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Indonesia",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Japan",
-          "region": "Asia",
-          "broadcaster": "WOWOW",
-          "channels": [
-            "WOWOW"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Malaysia",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Philippines",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Singapore",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "South Korea",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Taiwan",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Thailand",
-          "region": "Asia",
-          "broadcaster": "Premier Sports",
-          "channels": [
-            "Premier Sports 1",
-            "Premier Sports 2",
-            "Premier Sports Rugby",
-            "Premier Sports Player"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Algeria",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Bahrain",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Egypt",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Iraq",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Israel",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "Sport 5",
-          "channels": [
-            "Sport 5"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Jordan",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Kuwait",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Lebanon",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Libya",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Morocco",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Oman",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Qatar",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Saudi Arabia",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Tunisia",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "UAE",
-          "region": "Middle East & N. Africa",
-          "broadcaster": "TOD TV (Starzplay)",
-          "channels": [
-            "TOD",
-            "Starzplay"
-          ],
-          "type": "streaming",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "South Africa",
-          "region": "Sub-Saharan Africa",
-          "broadcaster": "SuperSport",
-          "channels": [
-            "SuperSport Rugby",
-            "SuperSport Grandstand",
-            "DStv Stream"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Sub-Saharan Africa",
-          "region": "Sub-Saharan Africa",
-          "broadcaster": "SuperSport",
-          "channels": [
-            "SuperSport Rugby",
-            "SuperSport Grandstand",
-            "DStv Stream"
-          ],
-          "type": "pay_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "Sub-Saharan Africa",
-          "region": "Sub-Saharan Africa",
-          "broadcaster": "TV5MONDE",
-          "channels": [
-            "TV5MONDE (free-to-air, select matches)",
-            "TV5MONDEplus"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        }
-      ],
-      "broadcaster_count": 70
-    },
-    {
       "id": "sixn_ENG_FRA_2027-02-14",
       "sport": "rugby_union",
       "competition": "Six Nations",
@@ -35077,34 +35095,23 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "ITV",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "ITV 1 England",
+            "ITV X",
+            "STV Player",
+            "STV Scotland",
+            "UTV Northern Ireland"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -35559,12 +35566,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -35678,12 +35685,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -35890,6 +35897,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -36020,7 +36039,7 @@
       "comp_code": "SIXN",
       "home_team": "England U-20",
       "away_team": "Italy U-20",
-      "kickoff": "2027-02-19T15:15:00Z",
+      "kickoff": "2027-02-19T19:15:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -36958,7 +36977,7 @@
       "comp_code": "SIXN",
       "home_team": "Wales U-20",
       "away_team": "Ireland U-20",
-      "kickoff": "2027-02-19T15:45:00Z",
+      "kickoff": "2027-02-19T19:45:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -37908,7 +37927,7 @@
       "comp_code": "SIXN",
       "home_team": "France U-20",
       "away_team": "Scotland U-20",
-      "kickoff": "2027-02-19T16:00:00Z",
+      "kickoff": "2027-02-19T20:00:00Z",
       "matchday": 3,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -38846,7 +38865,7 @@
       "comp_code": "URC",
       "home_team": "Lions",
       "away_team": "Sharks",
-      "kickoff": "2027-02-20T05:00:00Z",
+      "kickoff": "2027-02-20T09:00:00Z",
       "matchday": 8,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -39094,35 +39113,20 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "BBC",
-          "channels": [
-            "BBC One",
-            "BBC Two",
-            "BBC iPlayer"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
-            "S4C",
-            "S4C Clic"
+            "S4C Clic",
+            "S4C Digital"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "Welsh-language coverage of Wales matches"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -39577,12 +39581,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -39696,12 +39700,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -39908,6 +39912,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -40046,34 +40062,23 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "ITV",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "ITV 1 England",
+            "ITV X",
+            "STV Player",
+            "STV Scotland",
+            "UTV Northern Ireland"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -40528,12 +40533,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -40647,12 +40652,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -40859,6 +40864,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -40997,7 +41014,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -41479,12 +41496,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -41598,12 +41615,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -41812,6 +41829,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -41931,7 +41960,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 71
+      "broadcaster_count": 72
     },
     {
       "id": "sixn_SCO_IRE_2027-03-04",
@@ -41940,7 +41969,7 @@
       "comp_code": "SIXN",
       "home_team": "Scotland U-20",
       "away_team": "Ireland U-20",
-      "kickoff": "2027-03-04T15:15:00Z",
+      "kickoff": "2027-03-04T19:15:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -42878,7 +42907,7 @@
       "comp_code": "SIXN",
       "home_team": "Italy U-20",
       "away_team": "France U-20",
-      "kickoff": "2027-03-05T14:10:00Z",
+      "kickoff": "2027-03-05T18:10:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -43816,7 +43845,7 @@
       "comp_code": "SIXN",
       "home_team": "Wales U-20",
       "away_team": "England U-20",
-      "kickoff": "2027-03-05T15:45:00Z",
+      "kickoff": "2027-03-05T19:45:00Z",
       "matchday": 4,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -44774,7 +44803,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -45243,12 +45272,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -45362,12 +45391,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -45576,6 +45605,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -45695,7 +45736,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 70
+      "broadcaster_count": 71
     },
     {
       "id": "sixn_ITA_FRA_2027-03-06",
@@ -45712,7 +45753,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -46194,12 +46235,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -46313,12 +46354,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -46527,6 +46568,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -46646,7 +46699,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 71
+      "broadcaster_count": 72
     },
     {
       "id": "sixn_WAL_ENG_2027-03-06",
@@ -46663,35 +46716,36 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
-          "broadcaster": "BBC",
+          "broadcaster": "ITV",
           "channels": [
-            "BBC One",
-            "BBC Two",
-            "BBC iPlayer"
+            "ITV 1 England",
+            "ITV X",
+            "STV Player",
+            "STV Scotland",
+            "UTV Northern Ireland"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "S4C",
           "channels": [
-            "S4C",
-            "S4C Clic"
+            "S4C Clic",
+            "S4C Digital"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "Welsh-language coverage of Wales matches"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -47146,12 +47200,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -47265,12 +47319,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -47479,6 +47533,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -47598,7 +47664,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 71
+      "broadcaster_count": 72
     },
     {
       "id": "sixn_ITA_WAL_2027-03-12",
@@ -47607,7 +47673,7 @@
       "comp_code": "SIXN",
       "home_team": "Italy U-20",
       "away_team": "Wales U-20",
-      "kickoff": "2027-03-12T15:15:00Z",
+      "kickoff": "2027-03-12T19:15:00Z",
       "matchday": 5,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -48557,7 +48623,7 @@
       "comp_code": "SIXN",
       "home_team": "England U-20",
       "away_team": "Scotland U-20",
-      "kickoff": "2027-03-12T15:45:00Z",
+      "kickoff": "2027-03-12T19:45:00Z",
       "matchday": 5,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -49495,7 +49561,7 @@
       "comp_code": "SIXN",
       "home_team": "Ireland U-20",
       "away_team": "France U-20",
-      "kickoff": "2027-03-12T16:00:00Z",
+      "kickoff": "2027-03-12T20:00:00Z",
       "matchday": 5,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -50441,34 +50507,20 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
-          "broadcaster": "ITV",
+          "broadcaster": "S4C",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "S4C Clic",
+            "S4C Digital"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -50923,12 +50975,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -51042,12 +51094,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -51254,6 +51306,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -51392,34 +51456,23 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
           "region": "UK",
           "broadcaster": "ITV",
           "channels": [
-            "ITV1",
-            "ITVX"
+            "ITV 1 England",
+            "ITV X",
+            "STV Player",
+            "STV Scotland",
+            "UTV Northern Ireland"
           ],
           "type": "free_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
-        },
-        {
-          "territory": "United Kingdom",
-          "region": "UK",
-          "broadcaster": "STV",
-          "channels": [
-            "STV",
-            "STV Player"
-          ],
-          "type": "free_tv",
-          "coverage": "live",
-          "confidence": "medium",
-          "source": "rights",
-          "note": "ITV coverage in Scotland"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Republic of Ireland",
@@ -51874,12 +51927,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -51993,12 +52046,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -52205,6 +52258,18 @@
           "coverage": "live",
           "confidence": "medium",
           "source": "rights"
+        },
+        {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Morocco",
@@ -52343,7 +52408,7 @@
       "status": "NS",
       "is_blackout": false,
       "uk_free_to_air": true,
-      "liveonsat_confirmed": false,
+      "liveonsat_confirmed": true,
       "broadcasters": [
         {
           "territory": "United Kingdom",
@@ -52825,12 +52890,12 @@
           "region": "Asia-Pacific",
           "broadcaster": "Stan Sport",
           "channels": [
-            "Stan Sport"
+            "Stan Sport Australia"
           ],
           "type": "streaming",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Fiji",
@@ -52944,12 +53009,12 @@
           "region": "Asia",
           "broadcaster": "WOWOW",
           "channels": [
-            "WOWOW"
+            "WOWOW Japan"
           ],
           "type": "pay_tv",
           "coverage": "live",
-          "confidence": "medium",
-          "source": "rights"
+          "confidence": "high",
+          "source": "liveonsat"
         },
         {
           "territory": "Malaysia",
@@ -53158,6 +53223,18 @@
           "source": "rights"
         },
         {
+          "territory": "Middle East & N. Africa",
+          "region": "Middle East & N. Africa",
+          "broadcaster": "TOD TV (Starzplay)",
+          "channels": [
+            "Starzplay Sports"
+          ],
+          "type": "streaming",
+          "coverage": "live",
+          "confidence": "high",
+          "source": "liveonsat"
+        },
+        {
           "territory": "Morocco",
           "region": "Middle East & N. Africa",
           "broadcaster": "TOD TV (Starzplay)",
@@ -53277,7 +53354,7 @@
           "source": "rights"
         }
       ],
-      "broadcaster_count": 71
+      "broadcaster_count": 72
     }
   ]
 }
